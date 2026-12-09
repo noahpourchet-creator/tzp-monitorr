@@ -266,13 +266,6 @@
   },
   "categories": {
     "Précommandes Pokémon": {
-      "https://www.tzp.fr/precommande/3914-pokemon-30-ans-pack-upc-Mentali-metamorph-playmat.html": {
-        "name": "Pokémon 30 Ans – UPC Mentali + Coffret Métamorph + Playmat Aleatoire",
-        "url": "https://www.tzp.fr/precommande/3914-pokemon-30-ans-pack-upc-Mentali-metamorph-playmat.html",
-        "price": "529,99 €",
-        "available": true,
-        "category": "Précommandes Pokémon"
-      },
       "https://www.tzp.fr/precommande/3891-pokemon-30-ans-pack-upc-mentali-display-ev02-fr.html": {
         "name": "Pokémon 30 Ans – UPC Mentali-ex + Display EV02 Evolutions à Paldea FR",
         "url": "https://www.tzp.fr/precommande/3891-pokemon-30-ans-pack-upc-mentali-display-ev02-fr.html",
@@ -282,6 +275,20 @@
       }
     },
     "Pokémon en Français": {
+      "https://www.tzp.fr/coffrets-etb-display-francais/3962-pokemon-etb-heros-transcendants-me02-5-fr-0196214132481.html": {
+        "name": "Pokémon – ETB Héros Transcendants ME02.5 – Coffret Dresseur d’élite (FR)",
+        "url": "https://www.tzp.fr/coffrets-etb-display-francais/3962-pokemon-etb-heros-transcendants-me02-5-fr-0196214132481.html",
+        "price": "99,99 €",
+        "available": true,
+        "category": "Pokémon en Français"
+      },
+      "https://www.tzp.fr/coffrets-etb-display-francais/3961-pokemon-151-coffret-premium-eaux-florissantes-12-boosters-fr-0196214123526.html": {
+        "name": "Pokémon 151 – Coffret Premium Eaux Florissantes – 12 Boosters (FR)",
+        "url": "https://www.tzp.fr/coffrets-etb-display-francais/3961-pokemon-151-coffret-premium-eaux-florissantes-12-boosters-fr-0196214123526.html",
+        "price": "199,99 €",
+        "available": true,
+        "category": "Pokémon en Français"
+      },
       "https://www.tzp.fr/coffrets-etb-display-francais/3957-pack-pokemon-30-ans-upc-Noctali-coffrets-mew-mewtwo-peluche-30-cm.html": {
         "name": "Pokémon 30 ans – UPC Noctali + Coffret Mew + Coffret Mewtwo + Peluche 30 cm",
         "url": "https://www.tzp.fr/coffrets-etb-display-francais/3957-pack-pokemon-30-ans-upc-Noctali-coffrets-mew-mewtwo-peluche-30-cm.html",
@@ -402,7 +409,7 @@
         "category": "Pokémon en Français"
       },
       "https://www.tzp.fr/coffrets-etb-display-francais/3513-pack-pokemon-30-ans-2-pokebox-nymphali-amphinobi-peluche.html": {
-        "name": "Pack Pokémon 30ᵉ Anniversaire – 2 Pokébox Nymphali & Amphinobi + Peluche 20 cm",
+        "name": "Pack Pokémon 30ᵉ Anniversaire – 2 Pokébox Nymphali + Amphinobi + Peluche 20 cm",
         "url": "https://www.tzp.fr/coffrets-etb-display-francais/3513-pack-pokemon-30-ans-2-pokebox-nymphali-amphinobi-peluche.html",
         "price": "79,99 €",
         "available": true,
@@ -473,6 +480,13 @@
       }
     },
     "One Piece": {
+      "https://www.tzp.fr/one-piece/3965-one-piece-illustration-box-ib-09-sanji-charlotte-pudding-en-0810199506364.html": {
+        "name": "One Piece Card Game – Illustration Box IB-09 Sanji & Charlotte Pudding – 4 Boosters (EN)",
+        "url": "https://www.tzp.fr/one-piece/3965-one-piece-illustration-box-ib-09-sanji-charlotte-pudding-en-0810199506364.html",
+        "price": "34,99 €",
+        "available": true,
+        "category": "One Piece"
+      },
       "https://www.tzp.fr/one-piece/3893-one-piece-op-18-la-domination-de-dieu-double-pack-dp-13-fr.html": {
         "name": "One Piece OP-18 – La Domination de Dieu – Double Pack DP-13 FR",
         "url": "https://www.tzp.fr/one-piece/3893-one-piece-op-18-la-domination-de-dieu-double-pack-dp-13-fr.html",
