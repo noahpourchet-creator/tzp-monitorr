@@ -266,10 +266,101 @@
   },
   "categories": {
     "Précommandes Pokémon": {
-      "https://www.tzp.fr/precommande/3891-pokemon-30-ans-pack-upc-mentali-display-ev02-fr.html": {
-        "name": "Pokémon 30 Ans – UPC Mentali-ex + Display EV02 Evolutions à Paldea FR",
-        "url": "https://www.tzp.fr/precommande/3891-pokemon-30-ans-pack-upc-mentali-display-ev02-fr.html",
-        "price": "529,99 €",
+      "https://www.tzp.fr/precommande/2098-display-de-36-boosters-rivalitees-destines-ev10.html": {
+        "name": "Display Pokémon Rivalités Destinées FR ev10 + Protection Phoenix Shield",
+        "url": "https://www.tzp.fr/precommande/2098-display-de-36-boosters-rivalitees-destines-ev10.html",
+        "price": "279,99 €",
+        "available": true,
+        "category": "Précommandes Pokémon"
+      },
+      "https://www.tzp.fr/precommande/3976-pokemon-origine-perdue-eb11-display-36-boosters-fr-0820650564543.html": {
+        "name": "Pokémon Origine Perdue EB11 – Display de 36 Boosters en Français",
+        "url": "https://www.tzp.fr/precommande/3976-pokemon-origine-perdue-eb11-display-36-boosters-fr-0820650564543.html",
+        "price": "359,99 €",
+        "available": true,
+        "category": "Précommandes Pokémon"
+      },
+      "https://www.tzp.fr/precommande/3977-pokemon-etincelles-deferlantes-ev08-display-36-boosters-fr-0820650569159.html": {
+        "name": "Pokémon Étincelles Déferlantes EV08 – Display de 36 Boosters en Français",
+        "url": "https://www.tzp.fr/precommande/3977-pokemon-etincelles-deferlantes-ev08-display-36-boosters-fr-0820650569159.html",
+        "price": "239,99 €",
+        "available": true,
+        "category": "Précommandes Pokémon"
+      },
+      "https://www.tzp.fr/precommande/2875-display-36-boosters-ecarlate-et-violet-aventures-ensemble-ev09.html": {
+        "name": "Display 36 Boosters Ecarlate et violet Aventures Ensemble EV09 + Protection Phoenix Shield",
+        "url": "https://www.tzp.fr/precommande/2875-display-36-boosters-ecarlate-et-violet-aventures-ensemble-ev09.html",
+        "price": "219,99 €",
+        "available": true,
+        "category": "Précommandes Pokémon"
+      },
+      "https://www.tzp.fr/precommande/2957-display-pokemon-flammes-obsidiennes-fr.html": {
+        "name": "Display Pokémon Flammes Obsidiennes FR ev03 + Protection Phoenix Shield",
+        "url": "https://www.tzp.fr/precommande/2957-display-pokemon-flammes-obsidiennes-fr.html",
+        "price": "219,99 €",
+        "available": true,
+        "category": "Précommandes Pokémon"
+      },
+      "https://www.tzp.fr/precommande/3701-display-pokemon-astres-radieux-eb10-36-boosters-francais.html": {
+        "name": "Display Pokémon Épée et Bouclier Astres Radieux EB10 – 36 Boosters Français",
+        "url": "https://www.tzp.fr/precommande/3701-display-pokemon-astres-radieux-eb10-36-boosters-francais.html",
+        "price": "259,99 €",
+        "available": true,
+        "category": "Précommandes Pokémon"
+      },
+      "https://www.tzp.fr/precommande/3978-pokemon-evolutions-prismatiques-ev8-5-display-8-mini-tins-fr-0196214105577.html": {
+        "name": "Pokémon Évolutions Prismatiques EV8.5 – Display de 8 Mini Tins FR",
+        "url": "https://www.tzp.fr/precommande/3978-pokemon-evolutions-prismatiques-ev8-5-display-8-mini-tins-fr-0196214105577.html",
+        "price": "159,99 €",
+        "available": true,
+        "category": "Précommandes Pokémon"
+      },
+      "https://www.tzp.fr/precommande/363-etb-mega-evolution-gardevoir.html": {
+        "name": "ETB Méga Evolution ME01 (Gardevoir)",
+        "url": "https://www.tzp.fr/precommande/363-etb-mega-evolution-gardevoir.html",
+        "price": "89,99 €",
+        "available": true,
+        "category": "Précommandes Pokémon"
+      },
+      "https://www.tzp.fr/precommande/364-etb-mega-evolution-lucario.html": {
+        "name": "ETB Méga Evolution ME01 (Lucario)",
+        "url": "https://www.tzp.fr/precommande/364-etb-mega-evolution-lucario.html",
+        "price": "89,99 €",
+        "available": true,
+        "category": "Précommandes Pokémon"
+      },
+      "https://www.tzp.fr/precommande/1072-coffret-premium-figurine-lucario-ex-196214116993.html": {
+        "name": "Coffret Premium figurine Mega Lucario Ex",
+        "url": "https://www.tzp.fr/precommande/1072-coffret-premium-figurine-lucario-ex-196214116993.html",
+        "price": "39,99 €",
+        "available": true,
+        "category": "Précommandes Pokémon"
+      },
+      "https://www.tzp.fr/precommande/3986-pokemon-heros-transcendants-me02-5-display-10-bundles-fr.html": {
+        "name": "Pokémon Héros Transcendants ME02.5 – Display de 10 Bundles",
+        "url": "https://www.tzp.fr/precommande/3986-pokemon-heros-transcendants-me02-5-display-10-bundles-fr.html",
+        "price": "649,99 €",
+        "available": true,
+        "category": "Précommandes Pokémon"
+      },
+      "https://www.tzp.fr/precommande/3790-pokemon-30-anniversaire-duo-pack-High-Risk.html": {
+        "name": "Duo Pack 30 ans + 1 jeu de la gamme Mini Games",
+        "url": "https://www.tzp.fr/precommande/3790-pokemon-30-anniversaire-duo-pack-High-Risk.html",
+        "price": "25,99 €",
+        "available": true,
+        "category": "Précommandes Pokémon"
+      },
+      "https://www.tzp.fr/precommande/3704-pack-pokemon-etb-30-ans-lego-monkey-palace.html": {
+        "name": "Pack Pokémon 30 Ans – ETB 30ᵉ Anniversaire FR + Dream Drawing Pikachu Chinois",
+        "url": "https://www.tzp.fr/precommande/3704-pack-pokemon-etb-30-ans-lego-monkey-palace.html",
+        "price": "149,99 €",
+        "available": true,
+        "category": "Précommandes Pokémon"
+      },
+      "https://www.tzp.fr/precommande/3340-etb-pokemon-30-ans-coffret-amphinobi-ex.html": {
+        "name": "ETB Pokémon 30 ans + Coffret Mega Amphinobi-Ex",
+        "url": "https://www.tzp.fr/precommande/3340-etb-pokemon-30-ans-coffret-amphinobi-ex.html",
+        "price": "159,99 €",
         "available": true,
         "category": "Précommandes Pokémon"
       }
@@ -293,13 +384,6 @@
         "name": "Pokémon 30 ans – UPC Mentali + Coffret Mew + Coffret Mewtwo + Peluche 30 cm",
         "url": "https://www.tzp.fr/coffrets-etb-display-francais/3943-pack-pokemon-30-ans-upc-mentali-coffrets-mew-mewtwo-peluche-30-cm.html",
         "price": "599,99 €",
-        "available": true,
-        "category": "Pokémon en Français"
-      },
-      "https://www.tzp.fr/coffrets-etb-display-francais/3898-pack-pokemon-30-ans-mini-tin-jeu-dingo.html": {
-        "name": "Pokémon 30ᵉ Anniversaire – Mini Tin 30 ans + Jeu de la gamme Dingo",
-        "url": "https://www.tzp.fr/coffrets-etb-display-francais/3898-pack-pokemon-30-ans-mini-tin-jeu-dingo.html",
-        "price": "29,99 €",
         "available": true,
         "category": "Pokémon en Français"
       },
@@ -328,6 +412,13 @@
         "name": "Pokémon – Collection Création de Deck Miaouss-ex – Français",
         "url": "https://www.tzp.fr/coffrets-etb-display-francais/3861-pokemon-collection-creation-de-deck-miaouss-ex-fr-196214156630.html",
         "price": "11,99 €",
+        "available": true,
+        "category": "Pokémon en Français"
+      },
+      "https://www.tzp.fr/coffrets-etb-display-francais/3767-pack-pokemon-figurine-mew-30-ans-dream-drawing-chinois.html": {
+        "name": "Pokémon Coffret Figurine Mew 30 Ans + Jeu dingo",
+        "url": "https://www.tzp.fr/coffrets-etb-display-francais/3767-pack-pokemon-figurine-mew-30-ans-dream-drawing-chinois.html",
+        "price": "59,99 €",
         "available": true,
         "category": "Pokémon en Français"
       },
@@ -405,13 +496,6 @@
         "name": "ETB 30e Anniversaire + Display Chaos Ascendant",
         "url": "https://www.tzp.fr/coffrets-etb-display-francais/3379-pokemon-etb-30-ans-display-chaos-ascendant.html",
         "price": "299,99 €",
-        "available": true,
-        "category": "Pokémon en Français"
-      },
-      "https://www.tzp.fr/coffrets-etb-display-francais/3248-coffret-premiers-partenaires-serie-3-fr.html": {
-        "name": "Coffret Premiers Partenaires Série 3 FR",
-        "url": "https://www.tzp.fr/coffrets-etb-display-francais/3248-coffret-premiers-partenaires-serie-3-fr.html",
-        "price": "29,99 €",
         "available": true,
         "category": "Pokémon en Français"
       },
