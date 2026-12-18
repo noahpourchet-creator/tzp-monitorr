@@ -266,17 +266,31 @@
   },
   "categories": {
     "Précommandes Pokémon": {
-      "https://www.tzp.fr/precommande/363-etb-mega-evolution-gardevoir.html": {
-        "name": "ETB Méga Evolution ME01 (Gardevoir)",
-        "url": "https://www.tzp.fr/precommande/363-etb-mega-evolution-gardevoir.html",
-        "price": "89,99 €",
+      "https://www.tzp.fr/precommande/4019-pokemon-poings-fluides-me07-bundle-6-boosters-fr-0196214163751.html": {
+        "name": "Pokémon Poings Fluides ME07 – Bundle de 6 boosters en français",
+        "url": "https://www.tzp.fr/precommande/4019-pokemon-poings-fluides-me07-bundle-6-boosters-fr-0196214163751.html",
+        "price": "49,99 €",
         "available": true,
         "category": "Précommandes Pokémon"
       },
-      "https://www.tzp.fr/precommande/364-etb-mega-evolution-lucario.html": {
-        "name": "ETB Méga Evolution ME01 (Lucario)",
-        "url": "https://www.tzp.fr/precommande/364-etb-mega-evolution-lucario.html",
-        "price": "89,99 €",
+      "https://www.tzp.fr/precommande/4018-pokemon-poings-fluides-me07-tripack-sovkipou-fr-0196214164338.html": {
+        "name": "Pokémon Poings Fluides ME07 – Tripack Sovkipou – 3 Boosters FR",
+        "url": "https://www.tzp.fr/precommande/4018-pokemon-poings-fluides-me07-tripack-sovkipou-fr-0196214164338.html",
+        "price": "19,99 €",
+        "available": true,
+        "category": "Précommandes Pokémon"
+      },
+      "https://www.tzp.fr/precommande/4017-pokemon-poings-fluides-me07-display-36-boosters-fr-0196214164772.html": {
+        "name": "Pokémon Poings Fluides ME07 – Display de 36 boosters en français",
+        "url": "https://www.tzp.fr/precommande/4017-pokemon-poings-fluides-me07-display-36-boosters-fr-0196214164772.html",
+        "price": "219,99 €",
+        "available": true,
+        "category": "Précommandes Pokémon"
+      },
+      "https://www.tzp.fr/precommande/4016-pokemon-etb-poings-fluides-me07-9-boosters-fr-0196214163638.html": {
+        "name": "Pokémon Poings Fluides ME07 – Coffret Dresseur d’élite (ETB) – 9 Boosters FR",
+        "url": "https://www.tzp.fr/precommande/4016-pokemon-etb-poings-fluides-me07-9-boosters-fr-0196214163638.html",
+        "price": "69,99 €",
         "available": true,
         "category": "Précommandes Pokémon"
       }
@@ -466,6 +480,20 @@
       }
     },
     "One Piece": {
+      "https://www.tzp.fr/one-piece/4012-one-piece-st-38-baroque-works-deck-demarrage-fr-4582770079067.html": {
+        "name": "One Piece Card Game – Deck de démarrage ST-38 Baroque Works (FR)",
+        "url": "https://www.tzp.fr/one-piece/4012-one-piece-st-38-baroque-works-deck-demarrage-fr-4582770079067.html",
+        "price": "19,99 €",
+        "available": true,
+        "category": "One Piece"
+      },
+      "https://www.tzp.fr/one-piece/4010-one-piece-st-37-les-pirates-et-la-princesse-du-desert-fr-4582770079036.html": {
+        "name": "One Piece Card Game – Deck de démarrage ST-37 Les Pirates et la Princesse du Désert (FR)",
+        "url": "https://www.tzp.fr/one-piece/4010-one-piece-st-37-les-pirates-et-la-princesse-du-desert-fr-4582770079036.html",
+        "price": "19,99 €",
+        "available": true,
+        "category": "One Piece"
+      },
       "https://www.tzp.fr/one-piece/3966-one-piece-illustration-box-ib-10-shanks-benn-beckman-en.html": {
         "name": "One Piece Card Game – Illustration Box IB-10 Shanks & Benn Beckman – 4 Boosters (EN)",
         "url": "https://www.tzp.fr/one-piece/3966-one-piece-illustration-box-ib-10-shanks-benn-beckman-en.html",
