@@ -306,7 +306,7 @@
       "https://www.tzp.fr/coffrets-etb-display-francais/3790-pokemon-30-anniversaire-duo-pack-High-Risk.html": {
         "name": "Duo Pack 30 ans + 1 jeu de la gamme Mini Games",
         "url": "https://www.tzp.fr/coffrets-etb-display-francais/3790-pokemon-30-anniversaire-duo-pack-High-Risk.html",
-        "price": "25,99 €",
+        "price": "24,99 €",
         "available": true,
         "category": "Pokémon en Français"
       },
@@ -348,7 +348,14 @@
       "https://www.tzp.fr/coffrets-etb-display-francais/3990-pokemon-aventures-ensemble-ev09-demi-display-18-boosters-fr.html": {
         "name": "Pokémon Aventures Ensemble EV09 – Demi-display de 18 boosters (FR) + Acrylique",
         "url": "https://www.tzp.fr/coffrets-etb-display-francais/3990-pokemon-aventures-ensemble-ev09-demi-display-18-boosters-fr.html",
-        "price": "119,99 €",
+        "price": "109,99 €",
+        "available": true,
+        "category": "Pokémon en Français"
+      },
+      "https://www.tzp.fr/coffrets-etb-display-francais/3962-pokemon-etb-heros-transcendants-me02-5-fr-0196214132481.html": {
+        "name": "Pokémon – ETB Héros Transcendants ME02.5 – Coffret Dresseur d’élite (FR)",
+        "url": "https://www.tzp.fr/coffrets-etb-display-francais/3962-pokemon-etb-heros-transcendants-me02-5-fr-0196214132481.html",
+        "price": "99,99 €",
         "available": true,
         "category": "Pokémon en Français"
       },
@@ -360,7 +367,7 @@
         "category": "Pokémon en Français"
       },
       "https://www.tzp.fr/coffrets-etb-display-francais/3877-pokemon-30-ans-pack-coffret-mewtwo-jeu-dingo.html": {
-        "name": "Pokémon 30 Ans – Coffret Figurine Mewtwo + Jeu Dingo en Boîte Métal",
+        "name": "Pokémon 30 Ans – Coffret Figurine Mewtwo + Jeu Offert",
         "url": "https://www.tzp.fr/coffrets-etb-display-francais/3877-pokemon-30-ans-pack-coffret-mewtwo-jeu-dingo.html",
         "price": "59,99 €",
         "available": true,
