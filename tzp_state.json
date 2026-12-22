@@ -265,9 +265,222 @@
     }
   },
   "categories": {
-    "Précommandes Pokémon": {},
-    "Pokémon en Français": {},
-    "One Piece": {}
+    "Précommandes Pokémon": {
+      "https://www.tzp.fr/precommande/4019-pokemon-poings-fluides-me07-bundle-6-boosters-fr-0196214163751.html": {
+        "name": "Pokémon Poings Fluides ME07 – Bundle de 6 boosters en français",
+        "url": "https://www.tzp.fr/precommande/4019-pokemon-poings-fluides-me07-bundle-6-boosters-fr-0196214163751.html",
+        "price": "49,99 €",
+        "available": true,
+        "category": "Précommandes Pokémon"
+      },
+      "https://www.tzp.fr/precommande/4018-pokemon-poings-fluides-me07-tripack-sovkipou-fr-0196214164338.html": {
+        "name": "Pokémon Poings Fluides ME07 – Tripack Sovkipou – 3 Boosters FR",
+        "url": "https://www.tzp.fr/precommande/4018-pokemon-poings-fluides-me07-tripack-sovkipou-fr-0196214164338.html",
+        "price": "19,99 €",
+        "available": true,
+        "category": "Précommandes Pokémon"
+      },
+      "https://www.tzp.fr/precommande/4017-pokemon-poings-fluides-me07-display-36-boosters-fr-0196214164772.html": {
+        "name": "Pokémon Poings Fluides ME07 – Display de 36 boosters en français",
+        "url": "https://www.tzp.fr/precommande/4017-pokemon-poings-fluides-me07-display-36-boosters-fr-0196214164772.html",
+        "price": "219,99 €",
+        "available": true,
+        "category": "Précommandes Pokémon"
+      },
+      "https://www.tzp.fr/precommande/4016-pokemon-etb-poings-fluides-me07-9-boosters-fr-0196214163638.html": {
+        "name": "Pokémon Poings Fluides ME07 – Coffret Dresseur d’élite (ETB) – 9 Boosters FR",
+        "url": "https://www.tzp.fr/precommande/4016-pokemon-etb-poings-fluides-me07-9-boosters-fr-0196214163638.html",
+        "price": "69,99 €",
+        "available": true,
+        "category": "Précommandes Pokémon"
+      }
+    },
+    "Pokémon en Français": {
+      "https://www.tzp.fr/coffrets-etb-display-francais/3704-pack-pokemon-etb-30-ans-lego-monkey-palace.html": {
+        "name": "Pack Pokémon 30 Ans – ETB 30ᵉ Anniversaire FR + Dream Drawing Pikachu Chinois",
+        "url": "https://www.tzp.fr/coffrets-etb-display-francais/3704-pack-pokemon-etb-30-ans-lego-monkey-palace.html",
+        "price": "149,99 €",
+        "available": true,
+        "category": "Pokémon en Français"
+      },
+      "https://www.tzp.fr/coffrets-etb-display-francais/3790-pokemon-30-anniversaire-duo-pack-High-Risk.html": {
+        "name": "Duo Pack 30 ans + 1 jeu de la gamme Mini Games",
+        "url": "https://www.tzp.fr/coffrets-etb-display-francais/3790-pokemon-30-anniversaire-duo-pack-High-Risk.html",
+        "price": "24,99 €",
+        "available": true,
+        "category": "Pokémon en Français"
+      },
+      "https://www.tzp.fr/coffrets-etb-display-francais/1072-coffret-premium-figurine-lucario-ex-196214116993.html": {
+        "name": "Coffret Premium figurine Mega Lucario Ex",
+        "url": "https://www.tzp.fr/coffrets-etb-display-francais/1072-coffret-premium-figurine-lucario-ex-196214116993.html",
+        "price": "39,99 €",
+        "available": true,
+        "category": "Pokémon en Français"
+      },
+      "https://www.tzp.fr/coffrets-etb-display-francais/2957-display-pokemon-flammes-obsidiennes-fr.html": {
+        "name": "Display Pokémon Flammes Obsidiennes FR ev03 + Protection Phoenix Shield",
+        "url": "https://www.tzp.fr/coffrets-etb-display-francais/2957-display-pokemon-flammes-obsidiennes-fr.html",
+        "price": "219,99 €",
+        "available": true,
+        "category": "Pokémon en Français"
+      },
+      "https://www.tzp.fr/coffrets-etb-display-francais/2875-display-36-boosters-ecarlate-et-violet-aventures-ensemble-ev09.html": {
+        "name": "Display 36 Boosters Ecarlate et violet Aventures Ensemble EV09 + Protection Phoenix Shield",
+        "url": "https://www.tzp.fr/coffrets-etb-display-francais/2875-display-36-boosters-ecarlate-et-violet-aventures-ensemble-ev09.html",
+        "price": "219,99 €",
+        "available": true,
+        "category": "Pokémon en Français"
+      },
+      "https://www.tzp.fr/coffrets-etb-display-francais/3976-pokemon-origine-perdue-eb11-display-36-boosters-fr-0820650564543.html": {
+        "name": "Pokémon Origine Perdue EB11 – Display de 36 Boosters en Français",
+        "url": "https://www.tzp.fr/coffrets-etb-display-francais/3976-pokemon-origine-perdue-eb11-display-36-boosters-fr-0820650564543.html",
+        "price": "359,99 €",
+        "available": true,
+        "category": "Pokémon en Français"
+      },
+      "https://www.tzp.fr/coffrets-etb-display-francais/3991-pokemon-poke-ball-tin-octobre-2024-3-boosters-fr-0820650558948.html": {
+        "name": "Pokémon – Poké Ball Tin Octobre 2024 – 3 Boosters (FR)",
+        "url": "https://www.tzp.fr/coffrets-etb-display-francais/3991-pokemon-poke-ball-tin-octobre-2024-3-boosters-fr-0820650558948.html",
+        "price": "19,99 €",
+        "available": true,
+        "category": "Pokémon en Français"
+      },
+      "https://www.tzp.fr/coffrets-etb-display-francais/3990-pokemon-aventures-ensemble-ev09-demi-display-18-boosters-fr.html": {
+        "name": "Pokémon Aventures Ensemble EV09 – Demi-display de 18 boosters (FR) + Acrylique",
+        "url": "https://www.tzp.fr/coffrets-etb-display-francais/3990-pokemon-aventures-ensemble-ev09-demi-display-18-boosters-fr.html",
+        "price": "109,99 €",
+        "available": true,
+        "category": "Pokémon en Français"
+      },
+      "https://www.tzp.fr/coffrets-etb-display-francais/3957-pack-pokemon-30-ans-upc-Noctali-coffrets-mew-mewtwo-peluche-30-cm.html": {
+        "name": "Pokémon 30 ans – UPC Noctali + Coffret Mew + Coffret Mewtwo + Peluche 30 cm",
+        "url": "https://www.tzp.fr/coffrets-etb-display-francais/3957-pack-pokemon-30-ans-upc-Noctali-coffrets-mew-mewtwo-peluche-30-cm.html",
+        "price": "599,99 €",
+        "available": true,
+        "category": "Pokémon en Français"
+      },
+      "https://www.tzp.fr/coffrets-etb-display-francais/3877-pokemon-30-ans-pack-coffret-mewtwo-jeu-dingo.html": {
+        "name": "Pokémon 30 Ans – Coffret Figurine Mewtwo + Jeu Offert",
+        "url": "https://www.tzp.fr/coffrets-etb-display-francais/3877-pokemon-30-ans-pack-coffret-mewtwo-jeu-dingo.html",
+        "price": "59,99 €",
+        "available": true,
+        "category": "Pokémon en Français"
+      },
+      "https://www.tzp.fr/coffrets-etb-display-francais/3943-pack-pokemon-30-ans-upc-mentali-coffrets-mew-mewtwo-peluche-30-cm.html": {
+        "name": "Pokémon 30 ans – UPC Mentali + Coffret Mew + Coffret Mewtwo + Peluche 30 cm",
+        "url": "https://www.tzp.fr/coffrets-etb-display-francais/3943-pack-pokemon-30-ans-upc-mentali-coffrets-mew-mewtwo-peluche-30-cm.html",
+        "price": "599,99 €",
+        "available": true,
+        "category": "Pokémon en Français"
+      },
+      "https://www.tzp.fr/coffrets-etb-display-francais/3899-pokemon-30-ans-metamorph-booster-csv95c-chinois.html": {
+        "name": "Pokémon 30 Ans – Coffret Premium Métamorph + Booster CSV9.5C Chinois",
+        "url": "https://www.tzp.fr/coffrets-etb-display-francais/3899-pokemon-30-ans-metamorph-booster-csv95c-chinois.html",
+        "price": "89,99 €",
+        "available": true,
+        "category": "Pokémon en Français"
+      },
+      "https://www.tzp.fr/coffrets-etb-display-francais/3861-pokemon-collection-creation-de-deck-miaouss-ex-fr-196214156630.html": {
+        "name": "Pokémon – Collection Création de Deck Miaouss-ex – Français",
+        "url": "https://www.tzp.fr/coffrets-etb-display-francais/3861-pokemon-collection-creation-de-deck-miaouss-ex-fr-196214156630.html",
+        "price": "11,99 €",
+        "available": true,
+        "category": "Pokémon en Français"
+      },
+      "https://www.tzp.fr/coffrets-etb-display-francais/3791-pokemon-coffret-metamorph-30-ans-kikicri.html": {
+        "name": "Pokémon Coffret Métamorph 30 Ans + Kikicri ou Dobble",
+        "url": "https://www.tzp.fr/coffrets-etb-display-francais/3791-pokemon-coffret-metamorph-30-ans-kikicri.html",
+        "price": "89,99 €",
+        "available": true,
+        "category": "Pokémon en Français"
+      },
+      "https://www.tzp.fr/coffrets-etb-display-francais/3514-pack-pokemon-30-ans-collection-classeur-peluche-30-cm-0196214145153.html": {
+        "name": "Pokémon 30ᵉ Anniversaire – Coffret Classeur 5 Boosters (FR)",
+        "url": "https://www.tzp.fr/coffrets-etb-display-francais/3514-pack-pokemon-30-ans-collection-classeur-peluche-30-cm-0196214145153.html",
+        "price": "59,99 €",
+        "available": true,
+        "category": "Pokémon en Français"
+      },
+      "https://www.tzp.fr/coffrets-etb-display-francais/3515-pack-pokemon-30-ans-amphinobi-bol-2-verres-aleatoire.html": {
+        "name": "Pack Pokémon 30ᵉ Anniversaire – Coffret Amphinobi-ex + JEU POLLEN",
+        "url": "https://www.tzp.fr/coffrets-etb-display-francais/3515-pack-pokemon-30-ans-amphinobi-bol-2-verres-aleatoire.html",
+        "price": "49,99 €",
+        "available": true,
+        "category": "Pokémon en Français"
+      },
+      "https://www.tzp.fr/coffrets-etb-display-francais/3339-pokemon-30eme-anniversaire-coffret-nymphali-ex-.html": {
+        "name": "Pokémon 30ᵉ Anniversaire – Coffret Nymphali-ex + Mini game",
+        "url": "https://www.tzp.fr/coffrets-etb-display-francais/3339-pokemon-30eme-anniversaire-coffret-nymphali-ex-.html",
+        "price": "49,99 €",
+        "available": true,
+        "category": "Pokémon en Français"
+      },
+      "https://www.tzp.fr/coffrets-etb-display-francais/2939-coffret-premium-mega-amphinobi-ex-fr.html": {
+        "name": "Pokémon Coffret Premium Méga-Amphinobi EX FR – Collection Officielle",
+        "url": "https://www.tzp.fr/coffrets-etb-display-francais/2939-coffret-premium-mega-amphinobi-ex-fr.html",
+        "price": "49,99 €",
+        "available": true,
+        "category": "Pokémon en Français"
+      },
+      "https://www.tzp.fr/coffrets-etb-display-francais/2804-coffret-premium-mega-zygarde-ex-8-boosters.html": {
+        "name": "Coffret Premium Méga Zygarde ex (8 Boosters)",
+        "url": "https://www.tzp.fr/coffrets-etb-display-francais/2804-coffret-premium-mega-zygarde-ex-8-boosters.html",
+        "price": "49,99 €",
+        "available": true,
+        "category": "Pokémon en Français"
+      }
+    },
+    "One Piece": {
+      "https://www.tzp.fr/one-piece/4012-one-piece-st-38-baroque-works-deck-demarrage-fr-4582770079067.html": {
+        "name": "One Piece Card Game – Deck de démarrage ST-38 Baroque Works (FR)",
+        "url": "https://www.tzp.fr/one-piece/4012-one-piece-st-38-baroque-works-deck-demarrage-fr-4582770079067.html",
+        "price": "19,99 €",
+        "available": true,
+        "category": "One Piece"
+      },
+      "https://www.tzp.fr/one-piece/4010-one-piece-st-37-les-pirates-et-la-princesse-du-desert-fr-4582770079036.html": {
+        "name": "One Piece Card Game – Deck de démarrage ST-37 Les Pirates et la Princesse du Désert (FR)",
+        "url": "https://www.tzp.fr/one-piece/4010-one-piece-st-37-les-pirates-et-la-princesse-du-desert-fr-4582770079036.html",
+        "price": "19,99 €",
+        "available": true,
+        "category": "One Piece"
+      },
+      "https://www.tzp.fr/one-piece/3966-one-piece-illustration-box-ib-10-shanks-benn-beckman-en.html": {
+        "name": "One Piece Card Game – Illustration Box IB-10 Shanks & Benn Beckman – 4 Boosters (EN)",
+        "url": "https://www.tzp.fr/one-piece/3966-one-piece-illustration-box-ib-10-shanks-benn-beckman-en.html",
+        "price": "34,99 €",
+        "available": true,
+        "category": "One Piece"
+      },
+      "https://www.tzp.fr/one-piece/3965-one-piece-illustration-box-ib-09-sanji-charlotte-pudding-en-0810199506364.html": {
+        "name": "One Piece Card Game – Illustration Box IB-09 Sanji & Charlotte Pudding – 4 Boosters (EN)",
+        "url": "https://www.tzp.fr/one-piece/3965-one-piece-illustration-box-ib-09-sanji-charlotte-pudding-en-0810199506364.html",
+        "price": "34,99 €",
+        "available": true,
+        "category": "One Piece"
+      },
+      "https://www.tzp.fr/one-piece/3893-one-piece-op-18-la-domination-de-dieu-double-pack-dp-13-fr.html": {
+        "name": "One Piece OP-18 – La Domination de Dieu – Double Pack DP-13 FR",
+        "url": "https://www.tzp.fr/one-piece/3893-one-piece-op-18-la-domination-de-dieu-double-pack-dp-13-fr.html",
+        "price": "13,99 €",
+        "available": true,
+        "category": "One Piece"
+      },
+      "https://www.tzp.fr/one-piece/3892-one-piece-op18-la-domination-de-dieu-display-24-boosters-fr-4582770067408.html": {
+        "name": "One Piece OP-18 – La Domination de Dieu – Display de 24 boosters Anglais",
+        "url": "https://www.tzp.fr/one-piece/3892-one-piece-op18-la-domination-de-dieu-display-24-boosters-fr-4582770067408.html",
+        "price": "159,99 €",
+        "available": true,
+        "category": "One Piece"
+      },
+      "https://www.tzp.fr/one-piece/3797-display-one-piece-eb05-heroines-edition-vol2-francais-4582770059151.html": {
+        "name": "Display One Piece EB05 – Heroines Edition Vol.2 – 24 Boosters Français – Bandai",
+        "url": "https://www.tzp.fr/one-piece/3797-display-one-piece-eb05-heroines-edition-vol2-francais-4582770059151.html",
+        "price": "159,99 €",
+        "available": true,
+        "category": "One Piece"
+      }
+    }
   },
   "watched_products": {
     "etb_me06": {
@@ -275,9 +488,9 @@
       "url": "https://www.tzp.fr/precommande/3527-pokemon-me06-regne-delta-coffret-dresseur-elite-etb-francais-0196214143913.html",
       "ean": "0196214143913",
       "category": "Précommandes Pokémon",
-      "price": "Prix indisponible",
+      "price": "69,99 €",
       "available": false,
-      "add_to_cart": false,
+      "add_to_cart": true,
       "stock_known": true
     },
     "display_me06": {
@@ -285,9 +498,9 @@
       "url": "https://www.tzp.fr/precommande/3528-pokemon-me06-regne-delta-display-36-boosters-francais-0196214144613.html",
       "ean": "0196214144613",
       "category": "Précommandes Pokémon",
-      "price": "Prix indisponible",
+      "price": "229,99 €",
       "available": false,
-      "add_to_cart": false,
+      "add_to_cart": true,
       "stock_known": true
     }
   }
